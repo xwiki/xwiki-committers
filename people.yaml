@@ -4,7 +4,7 @@ people:
   9inpachi: { github_id: 36920441 }
   abocquet: { github_id: 4300678 }
   abusenius: { github_id: 628389 }
-  acotiuga: { github_id: 8121819 }
+  acotiuga: { github_id: 8121819, jira: acotiuga }
   amelentev: { github_id: 57016 }
   AndreasJonsson: { github_id: 676632 }
   AndreeaMoisa: { github_id: 1281851 }
@@ -13,14 +13,14 @@ people:
   arunreddy: { github_id: 149593 }
   asiri: { github_id: 2116606 }
   atallahade: { github_id: 2213999 }
-  aubincleme: { github_id: 5938943 }
+  aubincleme: { github_id: 5938943, jira: caubin }
   austriancoder: { github_id: 226420 }
   bflueras: { github_id: 464297 }
   bouquetf: { github_id: 1683403 }
   chalx: { github_id: 4411836 }
   chamika: { github_id: 754909 }
-  ChiuchiuSorin: { github_id: 104432589 }
-  christophe-nc: { github_id: 18612200 }
+  ChiuchiuSorin: { github_id: 104432589, jira: Sorin }
+  christophe-nc: { github_id: 18612200, jira: christophe-cn }
   cjdelisle: { github_id: 509047 }
   clemdee: { github_id: 45625842 }
   ClemensRobbenhaar: { github_id: 4411046 }
@@ -36,19 +36,19 @@ people:
   ElBatou: { github_id: 1959293 }
   EmilySterenfeld: { github_id: 11627221 }
   evalica: { github_id: 629552 }
-  Farcasut: { github_id: 92780090 }
+  Farcasut: { github_id: 92780090, jira: Farcasut }
   fitzlf: { github_id: 14341303 }
   flaviusx: { github_id: 664397 }
   Flixt: { github_id: 1724355 }
   fmancinelli: { github_id: 5425 }
-  fveron: { github_id: 2144084 }
-  gdelhumeau: { github_id: 1298947 }
+  fveron: { github_id: 2144084, jira: fveron }
+  gdelhumeau: { github_id: 1298947, jira: gdelhumeau }
   GridexX: { github_id: 50552672 }
-  gsautner: { github_id: 12866519 }
+  gsautner: { github_id: 12866519, jira: sautner }
   guillaumefenollar: { github_id: 1299315 }
   Haxsen: { github_id: 33906649 }
   Hritcu: { github_id: 79136927 }
-  IdentityOverflow: { github_id: 8590004 }
+  IdentityOverflow: { github_id: 8590004, jira: ppantiru }
   InsanusMokrassar: { github_id: 6850345 }
   jaindiv26: { github_id: 32436867 }
   jamesxu326: { github_id: 758645 }
@@ -57,7 +57,7 @@ people:
   jhaimerl: { github_id: 4716704 }
   jkraemer: { github_id: 19400 }
   jmarks: { github_id: 1319413 }
-  Josue-T: { github_id: 7387681 }
+  Josue-T: { github_id: 7387681, jira: josue }
   jvdrean: { github_id: 61268 }
   jvelo: { github_id: 58958 }
   kaaloo: { github_id: 67010 }
@@ -65,20 +65,20 @@ people:
   KebabRonin: { github_id: 92524740 }
   KebirYacine: { github_id: 2064139 }
   kevinwaro: { github_id: 10372162 }
-  kiloniner: { github_id: 17270947 }
+  kiloniner: { github_id: 17270947, jira: KiloNiner }
   kriptonis: { github_id: 1469316 }
-  ldubost: { github_id: 652233 }
-  lucaa: { github_id: 657716 }
-  manuelleduc: { github_id: 327856 }
+  ldubost: { github_id: 652233, jira: ludovic }
+  lucaa: { github_id: 657716, jira: lucaa }
+  manuelleduc: { github_id: 327856, jira: mleduc }
   marta-: { github_id: 651980 }
-  mathpce: { github_id: 124800888 }
+  mathpce: { github_id: 124800888, jira: mpace }
   maximaker: { github_id: 67849 }
   melix: { github_id: 316357 }
-  mflorea: { github_id: 652632 }
-  michitux: { github_id: 198317 }
+  mflorea: { github_id: 652632, jira: mflorea }
+  michitux: { github_id: 198317, jira: MichaelHamann }
   mmoreiradj: { github_id: 72556205 }
   moghrabi: { github_id: 48360912 }
-  mouhb: { github_id: 3015046 }
+  mouhb: { github_id: 3015046, jira: mouhb }
   mstaicu: { github_id: 999432 }
   nehagup: { github_id: 15074229 }
   oanalavinia: { github_id: 22794181 }
@@ -88,41 +88,41 @@ people:
   Pbast: { github_id: 7781704 }
   pbondoer: { github_id: 1671753 }
   pcojan: { github_id: 3341567 }
-  petrenkonikita112263: { github_id: 56109799 }
-  pjeanjean: { github_id: 7363343 }
+  petrenkonikita112263: { github_id: 56109799, jira: npetrenko }
+  pjeanjean: { github_id: 7363343, jira: pjeanjean }
   plandes: { github_id: 4460738 }
   polx: { github_id: 818835 }
-  raphj: { github_id: 3817365 }
-  rbancescu: { github_id: 201769456 }
+  raphj: { github_id: 3817365, jira: rjakse }
+  rbancescu: { github_id: 201769456, jira: rbancescu }
   rebelthor: { github_id: 3939935 }
   Remorax: { github_id: 26062692 }
   rewbs: { github_id: 74455 }
-  rstavro: { github_id: 652237 }
+  rstavro: { github_id: 652237, jira: ralucamorosan }
   sachin10101998: { github_id: 34926285 }
   sanchita141011: { github_id: 64057996 }
-  sarahxb: { github_id: 86785453 }
+  sarahxb: { github_id: 86785453, jira: SarahBuliga }
   sarthakgupta072: { github_id: 24408266 }
   sauthieg: { github_id: 128513 }
   savis: { github_id: 1547795 }
   sbaloul: { github_id: 6842245 }
   sdumitriu: { github_id: 88663 }
-  Sereza5: { github_id: 28761965 }
+  Sereza5: { github_id: 28761965, jira: "Lucas C" }
   sgaide: { github_id: 264559 }
   ShermanTank: { github_id: 4492164 }
-  slauriere: { github_id: 1022195 }
+  slauriere: { github_id: 1022195, jira: slauriere }
   slayerjain: { github_id: 12831254 }
   sorinello: { github_id: 721939 }
-  surli: { github_id: 1478232 }
+  surli: { github_id: 1478232, jira: surli }
   tdelafosse: { github_id: 2833825 }
   tepich: { github_id: 301807568 }
   tharinduj: { github_id: 4573317 }
   thimel: { github_id: 7886292 }
-  tkrieck: { github_id: 149672322 }
-  tmortagne: { github_id: 89175 }
+  tkrieck: { github_id: 149672322, jira: tkrieck }
+  tmortagne: { github_id: 89175, jira: tmortagne }
   torcq: { github_id: 3315060 }
-  trrenty: { github_id: 45433221 }
+  trrenty: { github_id: 45433221, jira: tcaras }
   VedantPol: { github_id: 73470369 }
-  vmassol: { github_id: 628267 }
+  vmassol: { github_id: 628267, jira: vmassol }
   woshilapin: { github_id: 2520723 }
   wr0ngway: { github_id: 3606 }
   wthrajat: { github_id: 38693805 }

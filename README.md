@@ -28,6 +28,10 @@ npm install
 npm run check                                   # validates the lists (run by CI on every pull request)
 node scripts/sync-github-teams.mjs              # prints the xwiki-contrib team changes the lists imply
 node scripts/sync-github-teams.mjs --apply      # makes them (an org owner token in GH_TOKEN)
+node scripts/sync-github-rulesets.mjs           # prints the branch rulesets and org settings to change
+node scripts/sync-github-rulesets.mjs --apply   # makes them (an org owner token in GH_TOKEN)
+node scripts/sync-jira-groups.mjs               # prints the JIRA committer group changes the lists imply
+node scripts/sync-jira-groups.mjs --apply       # makes them (a JIRA administrator token in JIRA_API_TOKEN)
 ```
 
-More syncs (xwiki organization teams, JIRA groups, the forum, Nexus) will be added here.
+More syncs (xwiki organization teams, the forum, Nexus) will be added here.
