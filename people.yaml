@@ -1,132 +1,133 @@
 # Everyone listed in xwiki.yaml or xwiki-contrib.yaml, keyed by GitHub login, with their username on each of our
 # servers once a sync needs it: xwikiorg (xwiki.org), jira, forum, openproject, nexus. No email addresses here.
+# github_id is the numeric GitHub user id: it never changes, while a login can be renamed.
 people:
-  9inpachi: {}
-  abocquet: {}
-  abusenius: {}
-  acotiuga: {}
-  amelentev: {}
-  amottier: {}
-  AndreasJonsson: {}
-  AndreeaMoisa: {}
-  andreluc: {}
-  ApostuDaniel: {}
-  arunreddy: {}
-  asiri: {}
-  atallahade: {}
-  aubincleme: {}
-  austriancoder: {}
-  bflueras: {}
-  bouquetf: {}
-  chalx: {}
-  chamika: {}
-  ChiuchiuSorin: {}
-  christophe-nc: {}
-  cjdelisle: {}
-  clemdee: {}
-  ClemensRobbenhaar: {}
-  Clementmagnard: {}
-  cristofp: {}
-  cvrabie: {}
-  DamianArado: {}
-  denisgotthans: {}
-  dgervalle: {}
-  DjeblounSidali: {}
-  douakli: {}
-  dschuan: {}
-  ElBatou: {}
-  EmilySterenfeld: {}
-  evalica: {}
-  Farcasut: {}
-  fitzlf: {}
-  flaviusx: {}
-  Flixt: {}
-  fmancinelli: {}
-  fveron: {}
-  gdelhumeau: {}
-  GridexX: {}
-  gsautner: {}
-  guillaumefenollar: {}
-  Haxsen: {}
-  Hritcu: {}
-  IdentityOverflow: {}
-  InsanusMokrassar: {}
-  jaindiv26: {}
-  jamesxu326: {}
-  jbousque: {}
-  jeremi: {}
-  jhaimerl: {}
-  jkraemer: {}
-  jmarks: {}
-  Josue-T: {}
-  jvdrean: {}
-  jvelo: {}
-  kaaloo: {}
-  kanedafromparis: {}
-  KebabRonin: {}
-  KebirYacine: {}
-  kevinwaro: {}
-  kiloniner: {}
-  kriptonis: {}
-  ldubost: {}
-  lucaa: {}
-  manuelleduc: {}
-  marta-: {}
-  mathpce: {}
-  maximaker: {}
-  melix: {}
-  mflorea: {}
-  michitux: {}
-  mmoreiradj: {}
-  moghrabi: {}
-  mouhb: {}
-  mstaicu: {}
-  nehagup: {}
-  oanalavinia: {}
-  oster: {}
-  pa1pal: {}
-  pabro: {}
-  Pbast: {}
-  pbondoer: {}
-  pcojan: {}
-  petrenkonikita112263: {}
-  pjeanjean: {}
-  plandes: {}
-  polx: {}
-  raphj: {}
-  rbancescu: {}
-  rebelthor: {}
-  Remorax: {}
-  rewbs: {}
-  rstavro: {}
-  sachin10101998: {}
-  sanchita141011: {}
-  sarahxb: {}
-  sarthakgupta072: {}
-  sauthieg: {}
-  savis: {}
-  sbaloul: {}
-  sdumitriu: {}
-  Sereza5: {}
-  sgaide: {}
-  ShermanTank: {}
-  SimpelMe: {}
-  slauriere: {}
-  slayerjain: {}
-  sorinello: {}
-  surli: {}
-  tdelafosse: {}
-  tepich: {}
-  tharinduj: {}
-  thimel: {}
-  tkrieck: {}
-  tmortagne: {}
-  torcq: {}
-  trrenty: {}
-  VedantPol: {}
-  vmassol: {}
-  woshilapin: {}
-  wr0ngway: {}
-  wthrajat: {}
-  yflory: {}
-  zoubir: {}
+  9inpachi: { github_id: 36920441 }
+  abocquet: { github_id: 4300678 }
+  abusenius: { github_id: 628389 }
+  acotiuga: { github_id: 8121819 }
+  amelentev: { github_id: 57016 }
+  amottier: { github_id: 5032635 }
+  AndreasJonsson: { github_id: 676632 }
+  AndreeaMoisa: { github_id: 1281851 }
+  andreluc: { github_id: 1481322 }
+  ApostuDaniel: { github_id: 79244856 }
+  arunreddy: { github_id: 149593 }
+  asiri: { github_id: 2116606 }
+  atallahade: { github_id: 2213999 }
+  aubincleme: { github_id: 5938943 }
+  austriancoder: { github_id: 226420 }
+  bflueras: { github_id: 464297 }
+  bouquetf: { github_id: 1683403 }
+  chalx: { github_id: 4411836 }
+  chamika: { github_id: 754909 }
+  ChiuchiuSorin: { github_id: 104432589 }
+  christophe-nc: { github_id: 18612200 }
+  cjdelisle: { github_id: 509047 }
+  clemdee: { github_id: 45625842 }
+  ClemensRobbenhaar: { github_id: 4411046 }
+  Clementmagnard: { github_id: 13221189 }
+  cristofp: { github_id: 4295054 }
+  cvrabie: { github_id: 256405 }
+  DamianArado: { github_id: 62954367 }
+  denisgotthans: { github_id: 4377473 }
+  dgervalle: { github_id: 652660 }
+  DjeblounSidali: { github_id: 1992390 }
+  douakli: { github_id: 132468278 }
+  dschuan: { github_id: 21081648 }
+  ElBatou: { github_id: 1959293 }
+  EmilySterenfeld: { github_id: 11627221 }
+  evalica: { github_id: 629552 }
+  Farcasut: { github_id: 92780090 }
+  fitzlf: { github_id: 14341303 }
+  flaviusx: { github_id: 664397 }
+  Flixt: { github_id: 1724355 }
+  fmancinelli: { github_id: 5425 }
+  fveron: { github_id: 2144084 }
+  gdelhumeau: { github_id: 1298947 }
+  GridexX: { github_id: 50552672 }
+  gsautner: { github_id: 12866519 }
+  guillaumefenollar: { github_id: 1299315 }
+  Haxsen: { github_id: 33906649 }
+  Hritcu: { github_id: 79136927 }
+  IdentityOverflow: { github_id: 8590004 }
+  InsanusMokrassar: { github_id: 6850345 }
+  jaindiv26: { github_id: 32436867 }
+  jamesxu326: { github_id: 758645 }
+  jbousque: { github_id: 531686 }
+  jeremi: { github_id: 9537 }
+  jhaimerl: { github_id: 4716704 }
+  jkraemer: { github_id: 19400 }
+  jmarks: { github_id: 1319413 }
+  Josue-T: { github_id: 7387681 }
+  jvdrean: { github_id: 61268 }
+  jvelo: { github_id: 58958 }
+  kaaloo: { github_id: 67010 }
+  kanedafromparis: { github_id: 1420213 }
+  KebabRonin: { github_id: 92524740 }
+  KebirYacine: { github_id: 2064139 }
+  kevinwaro: { github_id: 10372162 }
+  kiloniner: { github_id: 17270947 }
+  kriptonis: { github_id: 1469316 }
+  ldubost: { github_id: 652233 }
+  lucaa: { github_id: 657716 }
+  manuelleduc: { github_id: 327856 }
+  marta-: { github_id: 651980 }
+  mathpce: { github_id: 124800888 }
+  maximaker: { github_id: 67849 }
+  melix: { github_id: 316357 }
+  mflorea: { github_id: 652632 }
+  michitux: { github_id: 198317 }
+  mmoreiradj: { github_id: 72556205 }
+  moghrabi: { github_id: 48360912 }
+  mouhb: { github_id: 3015046 }
+  mstaicu: { github_id: 999432 }
+  nehagup: { github_id: 15074229 }
+  oanalavinia: { github_id: 22794181 }
+  oster: { github_id: 122978 }
+  pa1pal: { github_id: 6936968 }
+  pabro: { github_id: 3806920 }
+  Pbast: { github_id: 7781704 }
+  pbondoer: { github_id: 1671753 }
+  pcojan: { github_id: 3341567 }
+  petrenkonikita112263: { github_id: 56109799 }
+  pjeanjean: { github_id: 7363343 }
+  plandes: { github_id: 4460738 }
+  polx: { github_id: 818835 }
+  raphj: { github_id: 3817365 }
+  rbancescu: { github_id: 201769456 }
+  rebelthor: { github_id: 3939935 }
+  Remorax: { github_id: 26062692 }
+  rewbs: { github_id: 74455 }
+  rstavro: { github_id: 652237 }
+  sachin10101998: { github_id: 34926285 }
+  sanchita141011: { github_id: 64057996 }
+  sarahxb: { github_id: 86785453 }
+  sarthakgupta072: { github_id: 24408266 }
+  sauthieg: { github_id: 128513 }
+  savis: { github_id: 1547795 }
+  sbaloul: { github_id: 6842245 }
+  sdumitriu: { github_id: 88663 }
+  Sereza5: { github_id: 28761965 }
+  sgaide: { github_id: 264559 }
+  ShermanTank: { github_id: 4492164 }
+  SimpelMe: { github_id: 31295375 }
+  slauriere: { github_id: 1022195 }
+  slayerjain: { github_id: 12831254 }
+  sorinello: { github_id: 721939 }
+  surli: { github_id: 1478232 }
+  tdelafosse: { github_id: 2833825 }
+  tepich: { github_id: 301807568 }
+  tharinduj: { github_id: 4573317 }
+  thimel: { github_id: 7886292 }
+  tkrieck: { github_id: 149672322 }
+  tmortagne: { github_id: 89175 }
+  torcq: { github_id: 3315060 }
+  trrenty: { github_id: 45433221 }
+  VedantPol: { github_id: 73470369 }
+  vmassol: { github_id: 628267 }
+  woshilapin: { github_id: 2520723 }
+  wr0ngway: { github_id: 3606 }
+  wthrajat: { github_id: 38693805 }
+  yflory: { github_id: 7669169 }
+  zoubir: { github_id: 80687 }

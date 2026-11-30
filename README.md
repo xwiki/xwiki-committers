@@ -6,7 +6,7 @@ The list of committers of the [xwiki](https://github.com/xwiki) and [xwiki-contr
 |---|---|
 | [`xwiki.yaml`](xwiki.yaml) | Core committers and emeritus core committers. |
 | [`xwiki-contrib.yaml`](xwiki-contrib.yaml) | Committers and emeritus committers of each xwiki-contrib repository. |
-| [`people.yaml`](people.yaml) | Everyone listed above, keyed by GitHub login, with their username on our other servers once a sync needs it. |
+| [`people.yaml`](people.yaml) | Everyone listed above, keyed by GitHub login, with their numeric GitHub id (which survives a rename) and their username on our other servers once a sync needs it. |
 
 ## Rules
 

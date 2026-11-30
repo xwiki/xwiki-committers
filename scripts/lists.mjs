@@ -52,6 +52,9 @@ export function validate({ xwiki, contrib, people }) {
     }
     return seen;
   };
+  for (const [login, info] of Object.entries(people)) {
+    if (!Number.isInteger(info?.github_id)) errors.push(`people.yaml: ${login} needs its numeric github_id`);
+  }
   const c = check('xwiki.yaml committers', xwiki.committers);
   for (const l of check('xwiki.yaml emeritus', xwiki.emeritus)) {
     if (c.has(l)) errors.push(`xwiki.yaml: ${l} is both committer and emeritus`);
