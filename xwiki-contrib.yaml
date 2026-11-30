@@ -102,13 +102,10 @@ repositories:
   application-changerequest:
     committers:
       - surli
-      - mathpce
       - rstavro
       - tmortagne
     emeritus:
       - oanalavinia
-      - slauriere
-      - raphj
   application-chartjs:
     emeritus:
       - manuelleduc
@@ -721,6 +718,9 @@ repositories:
   userauthenticatedevent-backport:
     committers:
       - tmortagne
+  very-simple-status:
+    committers:
+      - tkrieck
   webdav:
     emeritus:
       - tmortagne
