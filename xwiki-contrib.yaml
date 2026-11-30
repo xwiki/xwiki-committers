@@ -386,13 +386,6 @@ repositories:
   dokuwiki:
     committers:
       - michitux
-  doxia:
-    committers:
-      - tmortagne
-      - surli
-      - michitux
-    emeritus:
-      - manuelleduc
   draw.io:
     emeritus:
       - oanalavinia
@@ -411,7 +404,6 @@ repositories:
       - vmassol
     emeritus:
       - manuelleduc
-      - michitux
   guided-tour:
     committers:
       - ChiuchiuSorin
@@ -482,9 +474,6 @@ repositories:
   macro-formula:
     committers:
       - vmassol
-    emeritus:
-      - manuelleduc
-      - aubincleme
   macro-fullcalendar:
     committers:
       - ChiuchiuSorin
@@ -600,9 +589,6 @@ repositories:
   rss-display:
     committers:
       - vmassol
-    emeritus:
-      - michitux
-      - manuelleduc
   searchgrid:
     committers:
       - slauriere
