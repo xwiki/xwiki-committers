@@ -16,9 +16,36 @@ committers:
   - tmortagne
   - vmassol
 emeritus:
+  - abusenius
+  - amelentev
+  - AndreasJonsson
+  - asiri
   - atallahade
+  - austriancoder
   - cjdelisle
+  - cvrabie
   - dgervalle
+  - fmancinelli
+  - Hritcu
+  - jeremi
+  - jkraemer
+  - jvdrean
+  - jvelo
+  - kaaloo
   - ldubost
+  - marta-
+  - moghrabi
+  - rewbs
   - rstavro
   - sdumitriu
+  - sgaide
+  - slauriere
+  - tepich
+  - tharinduj
+  - thimel
+  - torcq
+  - wr0ngway
+  # Former committers without a known GitHub account.
+  - { name: Erwan Arzur }
+  - { name: Michael Holst }
+  - { name: Phung Hai Nam }

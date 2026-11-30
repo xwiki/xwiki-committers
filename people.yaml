@@ -1,22 +1,45 @@
 # Everyone listed in xwiki.yaml or xwiki-contrib.yaml, keyed by GitHub login, with their username on each of our
 # servers once a sync needs it: xwikiorg (xwiki.org), jira, forum, openproject, nexus. No email addresses here.
 people:
+  abusenius: {}
   acotiuga: {}
+  amelentev: {}
+  AndreasJonsson: {}
+  asiri: {}
   atallahade: {}
   aubincleme: {}
+  austriancoder: {}
   cjdelisle: {}
   ClemensRobbenhaar: {}
+  cvrabie: {}
   dgervalle: {}
+  fmancinelli: {}
   gdelhumeau: {}
+  Hritcu: {}
+  jeremi: {}
+  jkraemer: {}
+  jvdrean: {}
+  jvelo: {}
+  kaaloo: {}
   ldubost: {}
   lucaa: {}
   manuelleduc: {}
+  marta-: {}
   mflorea: {}
   michitux: {}
+  moghrabi: {}
   oanalavinia: {}
+  rewbs: {}
   rstavro: {}
   sdumitriu: {}
   Sereza5: {}
+  sgaide: {}
+  slauriere: {}
   surli: {}
+  tepich: {}
+  tharinduj: {}
+  thimel: {}
   tmortagne: {}
+  torcq: {}
   vmassol: {}
+  wr0ngway: {}
