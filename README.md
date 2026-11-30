@@ -10,12 +10,8 @@ The list of committers of the [xwiki](https://github.com/xwiki) and [xwiki-contr
 
 ## Rules
 
-* Core committers: [Committership](https://dev.xwiki.org/xwiki/bin/view/Community/Committership).
-* xwiki-contrib committers: the [adopted proposal](https://forum.xwiki.org/t/19109/18). In short:
-  * Each contrib repository has its own committers. Its committer team gets Admin on it. Core committers have access to every contrib repository and are listed on the ones they work on.
-  * A committer of the repository proposes a new committer. The vote takes place in a private forum message to the repository's committers and the core committers. When the repository has fewer than 3 committers, it passes with one +1 and no -1. A -1 from a core committer is binding.
-  * Once a year, committers who haven't worked on core or on any contrib repository in the past year become emeritus. Coming back only requires asking.
-  * "Working on a repository" means a commit changing the code that ships: files under `src/main/`, translation files excluded. Build, CI, test, documentation, release and bot commits don't count.
+* Core committers: [Committership](https://dev.xwiki.org/xwiki/bin/view/Community/Committership) on dev.xwiki.org.
+* xwiki-contrib committers: [Committers](https://contrib.xwiki.org/xwiki/bin/view/Main/Committers) on contrib.xwiki.org.
 
 ## Changing a list
 
