@@ -27,9 +27,10 @@ const read = (f) => (fs.existsSync(`${root}/${f}`) ? parse(fs.readFileSync(`${ro
 
 export function load() {
   const xwiki = read('xwiki.yaml');
+  const logins = (a) => (a || []).filter((e) => typeof e !== 'object');
   const contrib = read('xwiki-contrib.yaml');
   const people = read('people.yaml').people || {};
-  return { xwiki, contrib, people };
+  return { xwiki, contrib, people, logins };
 }
 
 /** @returns {string[]} the problems found, empty when the lists are consistent */
@@ -38,7 +39,13 @@ export function validate({ xwiki, contrib, people }) {
   const known = new Set(Object.keys(people).map((l) => l.toLowerCase()));
   const check = (where, logins = []) => {
     const seen = new Set();
-    for (const l of logins) {
+    for (const entry of logins) {
+      // A former committer without a known GitHub account is listed as { name: ... }.
+      if (entry && typeof entry === 'object') {
+        if (!entry.name) errors.push(`${where}: an entry without a GitHub login needs a name`);
+        continue;
+      }
+      const l = entry;
       if (!known.has(String(l).toLowerCase())) errors.push(`${where}: ${l} is missing from people.yaml`);
       if (seen.has(String(l).toLowerCase())) errors.push(`${where}: ${l} is listed twice`);
       seen.add(String(l).toLowerCase());
@@ -49,6 +56,7 @@ export function validate({ xwiki, contrib, people }) {
   for (const l of check('xwiki.yaml emeritus', xwiki.emeritus)) {
     if (c.has(l)) errors.push(`xwiki.yaml: ${l} is both committer and emeritus`);
   }
+  check('xwiki-contrib.yaml emeritus', contrib.emeritus);
   for (const [repo, lists] of Object.entries(contrib.repositories || {})) {
     const rc = check(`xwiki-contrib.yaml ${repo} committers`, lists.committers);
     for (const l of check(`xwiki-contrib.yaml ${repo} emeritus`, lists.emeritus)) {
