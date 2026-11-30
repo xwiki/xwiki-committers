@@ -252,9 +252,6 @@ repositories:
     emeritus:
       - ClemensRobbenhaar
       - tmortagne
-  application-polls:
-    committers:
-      - tmortagne
   application-publication-workflow-review:
     emeritus:
       - mouhb
@@ -566,8 +563,6 @@ repositories:
       - ApostuDaniel
       - vmassol
   macro-livetable-excel-export:
-    committers:
-      - tmortagne
     emeritus:
       - lucaa
   macro-mathjax:
