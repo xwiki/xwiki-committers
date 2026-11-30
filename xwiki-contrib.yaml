@@ -12,23 +12,19 @@ repositories:
   ai-llm:
     committers:
       - IdentityOverflow
-      - tmortagne
       - michitux
     emeritus:
       - ldubost
   ai-llm-benchmark:
     committers:
-      - IdentityOverflow
       - michitux
+      - IdentityOverflow
   ai-llm-matrix-bot:
     committers:
       - IdentityOverflow
   antora:
     committers:
       - aubincleme
-  api-docchangelog:
-    committers:
-      - tmortagne
   api-jsonstore:
     emeritus:
       - lucaa
@@ -64,11 +60,9 @@ repositories:
     committers:
       - manuelleduc
   application-admintools:
-    committers:
-      - tmortagne
     emeritus:
-      - amottier
       - michitux
+      - tmortagne
       - ClemensRobbenhaar
   application-antispam:
     committers:
@@ -77,13 +71,9 @@ repositories:
   application-back-to-top:
     emeritus:
       - slauriere
-  application-batchimport-sharepointblog:
-    committers:
-      - tmortagne
   application-blog:
     committers:
       - vmassol
-      - mflorea
       - manuelleduc
       - acotiuga
       - surli
@@ -91,19 +81,16 @@ repositories:
       - petrenkonikita112263
       - michitux
       - mouhb
-      - raphj
     emeritus:
       - ClemensRobbenhaar
       - lucaa
       - slauriere
-      - amottier
   application-changerequest:
     committers:
       - surli
       - rstavro
     emeritus:
       - oanalavinia
-      - tmortagne
   application-chartjs:
     emeritus:
       - manuelleduc
@@ -139,11 +126,9 @@ repositories:
       - raphj
       - acotiuga
   application-feedback-form:
-    committers:
-      - raphj
     emeritus:
+      - raphj
       - slauriere
-      - lucaa
   application-filemanager:
     committers:
       - mflorea
@@ -181,9 +166,6 @@ repositories:
   application-googleanalytics:
     emeritus:
       - vmassol
-  application-googleapps:
-    committers:
-      - tmortagne
   application-image-editor:
     emeritus:
       - trrenty
@@ -191,7 +173,6 @@ repositories:
     emeritus:
       - ClemensRobbenhaar
       - wthrajat
-      - manuelleduc
   application-invoices:
     committers:
       - tmortagne
@@ -215,7 +196,6 @@ repositories:
       - ClemensRobbenhaar
   application-nestedpagesmigrator:
     committers:
-      - tmortagne
       - raphj
     emeritus:
       - mouhb
@@ -229,11 +209,10 @@ repositories:
     committers:
       - manuelleduc
       - michitux
-      - tmortagne
     emeritus:
       - slauriere
   application-ocr:
-    committers:
+    emeritus:
       - tmortagne
   application-opengraph:
     emeritus:
@@ -267,7 +246,6 @@ repositories:
       - tmortagne
       - mouhb
     emeritus:
-      - raphj
       - rstavro
       - surli
   application-reviewpages:
@@ -283,7 +261,6 @@ repositories:
     committers:
       - surli
       - michitux
-      - tmortagne
   application-teams:
     committers:
       - tmortagne
@@ -338,8 +315,6 @@ repositories:
     emeritus:
       - tmortagne
   batchimport:
-    committers:
-      - tmortagne
     emeritus:
       - mouhb
       - lucaa
@@ -347,7 +322,6 @@ repositories:
     committers:
       - Josue-T
       - mathpce
-      - tmortagne
       - rstavro
       - IdentityOverflow
       - aubincleme
@@ -362,11 +336,8 @@ repositories:
   cli:
     committers:
       - raphj
-      - mathpce
       - Josue-T
-      - fveron
-    emeritus:
-      - michitux
+      - mathpce
   concurrent:
     committers:
       - tmortagne
@@ -377,7 +348,6 @@ repositories:
       - Josue-T
       - rbancescu
       - tmortagne
-      - lucaa
       - rstavro
       - trrenty
       - aubincleme
@@ -423,7 +393,6 @@ repositories:
       - michitux
     emeritus:
       - manuelleduc
-      - vmassol
   draw.io:
     emeritus:
       - oanalavinia
@@ -433,7 +402,6 @@ repositories:
   export-tools:
     committers:
       - Josue-T
-      - tmortagne
   extension-tweak:
     committers:
       - surli
@@ -446,9 +414,9 @@ repositories:
       - michitux
   guided-tour:
     committers:
-      - manuelleduc
       - ChiuchiuSorin
       - sarahxb
+      - manuelleduc
   info.bliki.wikipedia_parser:
     emeritus:
       - tmortagne
@@ -463,7 +431,6 @@ repositories:
   latex:
     committers:
       - vmassol
-      - tmortagne
     emeritus:
       - manuelleduc
       - michitux
@@ -484,7 +451,6 @@ repositories:
   link-format:
     committers:
       - Josue-T
-      - tmortagne
   listener-formula-pre-cacher:
     committers:
       - lucaa
@@ -493,7 +459,6 @@ repositories:
   livedata-inline-table:
     committers:
       - Josue-T
-      - tmortagne
     emeritus:
       - douakli
   location-search-macro:
@@ -508,18 +473,12 @@ repositories:
   macro-attachments:
     committers:
       - acotiuga
-    emeritus:
-      - slauriere
   macro-code-cached:
     committers:
       - vmassol
   macro-docaccordion:
     committers:
-      - tmortagne
       - acotiuga
-  macro-extendedtagcloud:
-    emeritus:
-      - clemdee
   macro-formula:
     committers:
       - vmassol
@@ -532,7 +491,6 @@ repositories:
       - KebabRonin
       - trrenty
     emeritus:
-      - amottier
       - mflorea
   macro-homepage-block:
     emeritus:
@@ -546,7 +504,6 @@ repositories:
       - lucaa
   macro-jwplayer:
     emeritus:
-      - amottier
       - acotiuga
   macro-kanban:
     committers:
@@ -556,12 +513,8 @@ repositories:
       - petrenkonikita112263
       - Farcasut
   macro-kroki:
-    committers:
-      - tmortagne
     emeritus:
-      - mflorea
       - ApostuDaniel
-      - vmassol
   macro-livetable-excel-export:
     emeritus:
       - lucaa
@@ -579,7 +532,6 @@ repositories:
     committers:
       - vmassol
       - aubincleme
-      - tmortagne
   macro-showhide:
     committers:
       - KebabRonin
@@ -593,7 +545,6 @@ repositories:
   macro-taggedpages:
     emeritus:
       - clemdee
-      - lucaa
   managed-dependencies-maven-plugin:
     emeritus:
       - aubincleme
@@ -615,9 +566,9 @@ repositories:
       - manuelleduc
       - raphj
       - ChiuchiuSorin
-      - aubincleme
       - Josue-T
       - lucaa
+      - aubincleme
     emeritus:
       - ClemensRobbenhaar
   openproject:
@@ -671,14 +622,14 @@ repositories:
   system-properties-updater:
     committers:
       - mouhb
-      - aubincleme
       - gsautner
+    emeritus:
+      - aubincleme
   thymeleaf:
     emeritus:
       - manuelleduc
   url-mapping:
     committers:
-      - tmortagne
       - raphj
   user-common:
     committers:
@@ -689,9 +640,6 @@ repositories:
   very-simple-status:
     committers:
       - tkrieck
-  webdav:
-    emeritus:
-      - tmortagne
   webjar-blueimp-gallery:
     emeritus:
       - oanalavinia
@@ -705,7 +653,6 @@ repositories:
   workflow-publication:
     committers:
       - acotiuga
-      - tmortagne
       - fveron
       - mathpce
     emeritus:
@@ -717,17 +664,15 @@ repositories:
     emeritus:
       - kevinwaro
   xtool:
-    committers:
-      - raphj
     emeritus:
-      - aubincleme
+      - raphj
   xwiki-authenticator-trusted:
     committers:
       - Josue-T
       - rstavro
-      - tmortagne
       - raphj
       - aubincleme
+      - tmortagne
     emeritus:
       - ldubost
   xwiki-helm:
@@ -736,9 +681,6 @@ repositories:
     emeritus:
       - mmoreiradj
       - GridexX
-  xwiki-plugin-collection:
-    committers:
-      - tmortagne
   xwiki-restserver:
     committers:
       - gdelhumeau
