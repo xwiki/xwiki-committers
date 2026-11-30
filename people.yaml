@@ -1,45 +1,132 @@
 # Everyone listed in xwiki.yaml or xwiki-contrib.yaml, keyed by GitHub login, with their username on each of our
 # servers once a sync needs it: xwikiorg (xwiki.org), jira, forum, openproject, nexus. No email addresses here.
 people:
+  9inpachi: {}
+  abocquet: {}
   abusenius: {}
   acotiuga: {}
   amelentev: {}
+  amottier: {}
   AndreasJonsson: {}
+  AndreeaMoisa: {}
+  andreluc: {}
+  ApostuDaniel: {}
+  arunreddy: {}
   asiri: {}
   atallahade: {}
   aubincleme: {}
   austriancoder: {}
+  bflueras: {}
+  bouquetf: {}
+  chalx: {}
+  chamika: {}
+  ChiuchiuSorin: {}
+  christophe-nc: {}
   cjdelisle: {}
+  clemdee: {}
   ClemensRobbenhaar: {}
+  Clementmagnard: {}
+  cristofp: {}
   cvrabie: {}
+  DamianArado: {}
+  denisgotthans: {}
   dgervalle: {}
+  DjeblounSidali: {}
+  douakli: {}
+  dschuan: {}
+  ElBatou: {}
+  EmilySterenfeld: {}
+  evalica: {}
+  Farcasut: {}
+  fitzlf: {}
+  flaviusx: {}
+  Flixt: {}
   fmancinelli: {}
+  fveron: {}
   gdelhumeau: {}
+  GridexX: {}
+  gsautner: {}
+  guillaumefenollar: {}
+  Haxsen: {}
   Hritcu: {}
+  IdentityOverflow: {}
+  InsanusMokrassar: {}
+  jaindiv26: {}
+  jamesxu326: {}
+  jbousque: {}
   jeremi: {}
+  jhaimerl: {}
   jkraemer: {}
+  jmarks: {}
+  Josue-T: {}
   jvdrean: {}
   jvelo: {}
   kaaloo: {}
+  kanedafromparis: {}
+  KebabRonin: {}
+  KebirYacine: {}
+  kevinwaro: {}
+  kiloniner: {}
+  kriptonis: {}
   ldubost: {}
   lucaa: {}
   manuelleduc: {}
   marta-: {}
+  mathpce: {}
+  maximaker: {}
+  melix: {}
   mflorea: {}
   michitux: {}
+  mmoreiradj: {}
   moghrabi: {}
+  mouhb: {}
+  mstaicu: {}
+  nehagup: {}
   oanalavinia: {}
+  oster: {}
+  pa1pal: {}
+  pabro: {}
+  Pbast: {}
+  pbondoer: {}
+  pcojan: {}
+  petrenkonikita112263: {}
+  pjeanjean: {}
+  plandes: {}
+  polx: {}
+  raphj: {}
+  rbancescu: {}
+  rebelthor: {}
+  Remorax: {}
   rewbs: {}
   rstavro: {}
+  sachin10101998: {}
+  sanchita141011: {}
+  sarahxb: {}
+  sarthakgupta072: {}
+  sauthieg: {}
+  savis: {}
+  sbaloul: {}
   sdumitriu: {}
   Sereza5: {}
   sgaide: {}
+  ShermanTank: {}
+  SimpelMe: {}
   slauriere: {}
+  slayerjain: {}
+  sorinello: {}
   surli: {}
+  tdelafosse: {}
   tepich: {}
   tharinduj: {}
   thimel: {}
+  tkrieck: {}
   tmortagne: {}
   torcq: {}
+  trrenty: {}
+  VedantPol: {}
   vmassol: {}
+  woshilapin: {}
   wr0ngway: {}
+  wthrajat: {}
+  yflory: {}
+  zoubir: {}
