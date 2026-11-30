@@ -6,7 +6,9 @@
   "license": "LGPL-2.1",
   "scripts": {
     "check": "node scripts/check.mjs",
-    "sync-github": "node scripts/sync-github-teams.mjs"
+    "sync-github": "node scripts/sync-github-teams.mjs",
+    "sync-github-rulesets": "node scripts/sync-github-rulesets.mjs",
+    "sync-jira": "node scripts/sync-jira-groups.mjs"
   },
   "dependencies": {
     "yaml": "2.8.1"
