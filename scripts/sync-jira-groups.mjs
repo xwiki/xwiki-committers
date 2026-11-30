@@ -25,7 +25,7 @@
 // - that group in the project's "Committers" role (resolve issues, set the Confidential security level) and
 //   "Administrators" role (project administration, which replaces the Project Lead).
 // The project of a repository is the JIRA key of its root pom.xml (xwiki.issueManagement.jira.id, or the
-// <issueManagement> URL).
+// <issueManagement> URL), else the key its recent commits reference most.
 // Dry run by default: prints the changes. `--apply` makes them (needs a JIRA administrator token in
 // JIRA_API_TOKEN). The roles' other members (xwiki-committers, contrib-committers...) are left alone.
 import { execFileSync } from 'node:child_process';
@@ -65,6 +65,21 @@ function projectKey(repo) {
   const im = pom.match(/<issueManagement>[\s\S]*?<\/issueManagement>/)?.[0] || '';
   return id || im.match(/jira\.xwiki\.org\/(?:browse|projects)\/([A-Z][A-Z0-9_]*)/)?.[1] || null;
 }
+// Fallback when the pom names no project (or there's no pom): the key most referenced by the last 100 commits.
+function keyFromCommits(repo) {
+  let messages;
+  try {
+    messages = execFileSync('gh', ['api', `repos/${ORG}/${repo}/commits?per_page=100`, '--jq', '.[].commit.message'],
+      { encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'], maxBuffer: 1 << 26 });
+  } catch { return null; }
+  const counts = new Map();
+  // Core keys are skipped: a repository extracted from core carries core's history.
+  const key = /\b(?!(?:UTF|SHA|ISO|JDK|CVE|GHSA|RFC|PR|XWIKI|XRENDERING|XCOMMONS)-)([A-Z][A-Z0-9]+)-\d+\b/g;
+  for (const m of messages.matchAll(key)) {
+    counts.set(m[1], (counts.get(m[1]) || 0) + 1);
+  }
+  return [...counts].sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+}
 
 const people = new Map(Object.entries(lists.people).map(([l, p]) => [l.toLowerCase(), p]));
 const plan = [], warnings = [];
@@ -72,8 +87,8 @@ const plan = [], warnings = [];
 const projects = new Map();
 for (const [repo, l] of Object.entries(lists.contrib.repositories || {})) {
   if (!l.committers?.length) continue;
-  const key = projectKey(repo);
-  if (!key) { warnings.push(`${repo}: no JIRA project key in its pom.xml`); continue; }
+  const key = projectKey(repo) || keyFromCommits(repo);
+  if (!key) { warnings.push(`${repo}: no JIRA project key in its pom.xml or its commits`); continue; }
   if (!projects.has(key)) projects.set(key, new Set());
   for (const c of l.committers) {
     const u = people.get(String(c).toLowerCase())?.jira;
@@ -82,7 +97,8 @@ for (const [repo, l] of Object.entries(lists.contrib.repositories || {})) {
 }
 for (const [key, users] of projects) {
   const roles = await jira(`project/${key}/role`);
-  if (!roles) { warnings.push(`JIRA project ${key} doesn't exist`); continue; }
+  // Not a JIRA project: the repository uses OpenProject (op.xwiki.org), whose sync doesn't exist yet.
+  if (!roles) { warnings.push(`${key} isn't a JIRA project (OpenProject?)`); continue; }
   const group = `contrib-${key.toLowerCase()}-committers`;
   const wanted = [...users];
   const current = await jira(`group/member?groupname=${encodeURIComponent(group)}&maxResults=1000`);
