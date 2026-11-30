@@ -1,0 +1,14 @@
+{
+  "name": "xwiki-committers",
+  "private": true,
+  "type": "module",
+  "description": "Committer lists of the xwiki and xwiki-contrib GitHub organizations and the scripts syncing them to our servers",
+  "license": "LGPL-2.1",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "sync-github": "node scripts/sync-github-teams.mjs"
+  },
+  "dependencies": {
+    "yaml": "2.8.1"
+  }
+}

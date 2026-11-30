@@ -1,0 +1,24 @@
+# Committers of the xwiki organization: core committers and emeritus core committers.
+# Rules: https://dev.xwiki.org/xwiki/bin/view/Community/Committership
+# Every change is a pull request linking the vote (or the emeritus notice).
+committers:
+  - acotiuga
+  - aubincleme
+  - ClemensRobbenhaar
+  - gdelhumeau
+  - lucaa
+  - manuelleduc
+  - mflorea
+  - michitux
+  - oanalavinia
+  - Sereza5
+  - surli
+  - tmortagne
+  - vmassol
+emeritus:
+  - atallahade
+  - cjdelisle
+  - dgervalle
+  - ldubost
+  - rstavro
+  - sdumitriu
