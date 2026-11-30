@@ -1,6 +1,5 @@
 # Everyone listed in xwiki.yaml or xwiki-contrib.yaml, keyed by GitHub login, with their username on each of our
 # servers once a sync needs it: xwikiorg (xwiki.org), jira, forum, openproject, nexus. No email addresses here.
-# github_id is the numeric GitHub user id: it never changes, while a login can be renamed.
 people:
   9inpachi: { github_id: 36920441 }
   abocquet: { github_id: 4300678 }
@@ -111,7 +110,6 @@ people:
   Sereza5: { github_id: 28761965 }
   sgaide: { github_id: 264559 }
   ShermanTank: { github_id: 4492164 }
-  SimpelMe: { github_id: 31295375 }
   slauriere: { github_id: 1022195 }
   slayerjain: { github_id: 12831254 }
   sorinello: { github_id: 721939 }

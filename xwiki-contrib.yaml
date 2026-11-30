@@ -23,7 +23,6 @@ repositories:
   ai-llm-matrix-bot:
     committers:
       - IdentityOverflow
-      - michitux
   antora:
     committers:
       - aubincleme
@@ -64,7 +63,6 @@ repositories:
   application-activitypub:
     committers:
       - manuelleduc
-      - tmortagne
   application-admintools:
     committers:
       - tmortagne
@@ -103,9 +101,9 @@ repositories:
     committers:
       - surli
       - rstavro
-      - tmortagne
     emeritus:
       - oanalavinia
+      - tmortagne
   application-chartjs:
     emeritus:
       - manuelleduc
@@ -153,6 +151,7 @@ repositories:
   application-flashmessages:
     committers:
       - KebabRonin
+    emeritus:
       - tmortagne
   application-forum:
     committers:
@@ -175,7 +174,6 @@ repositories:
     committers:
       - slauriere
       - Josue-T
-      - tmortagne
     emeritus:
       - ClemensRobbenhaar
       - vmassol
@@ -204,7 +202,6 @@ repositories:
   application-livedata-exporter:
     committers:
       - michitux
-      - surli
   application-meeting:
     committers:
       - tmortagne
@@ -225,9 +222,6 @@ repositories:
   application-nextcloud:
     committers:
       - raphj
-  application-notes:
-    committers:
-      - tmortagne
   application-notification-word:
     committers:
       - surli
@@ -248,12 +242,7 @@ repositories:
     committers:
       - Josue-T
       - slauriere
-  application-page-relations:
-    committers:
-      - tmortagne
   application-paragraph-numbering:
-    committers:
-      - tmortagne
     emeritus:
       - manuelleduc
   application-pinnedchildpages:
@@ -327,9 +316,6 @@ repositories:
       - aubincleme
     emeritus:
       - raphj
-  application-wantedpages:
-    committers:
-      - surli
   application-wiki-initializer:
     committers:
       - rstavro
@@ -346,7 +332,7 @@ repositories:
     committers:
       - ldubost
   authenticator-customfield:
-    committers:
+    emeritus:
       - tmortagne
   authenticator-pam:
     committers:
@@ -412,16 +398,12 @@ repositories:
       - mflorea
       - manuelleduc
       - pjeanjean
-      - petrenkonikita112263
       - tkrieck
-      - SimpelMe
       - ldubost
   cristal-integration:
     committers:
       - manuelleduc
       - pjeanjean
-      - petrenkonikita112263
-      - SimpelMe
   cristal-integration-nextcloud:
     committers:
       - manuelleduc
@@ -603,9 +585,6 @@ repositories:
       - vmassol
       - aubincleme
       - tmortagne
-  macro-ruby:
-    committers:
-      - tmortagne
   macro-showhide:
     committers:
       - KebabRonin
@@ -652,9 +631,6 @@ repositories:
   packaging-snap:
     emeritus:
       - VedantPol
-  page-approval:
-    committers:
-      - surli
   page-rights-viewer:
     committers:
       - mouhb
@@ -684,9 +660,6 @@ repositories:
   searchgrid:
     committers:
       - slauriere
-  statusmacro:
-    committers:
-      - tmortagne
   svg-rasterizer:
     emeritus:
       - vmassol
