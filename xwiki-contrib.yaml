@@ -1,0 +1,739 @@
+# Committers per xwiki-contrib repository.
+# Rules: https://forum.xwiki.org/t/19109/18 (and https://dev.xwiki.org/xwiki/bin/view/Community/Committership).
+# - committers: GitHub logins; the repository's team gets Admin on it.
+# - emeritus: former committers of the repository; coming back only requires asking.
+# Core committers (xwiki.yaml) have access to every repository; they're listed here only where they work.
+# A repository missing from this file has no committers.
+# Every change is a pull request linking the vote (or the emeritus notice).
+repositories:
+  advanced-bookmarks:
+    committers:
+      - christophe-nc
+  ai-llm:
+    committers:
+      - IdentityOverflow
+      - michitux
+    emeritus:
+      - ldubost
+  ai-llm-benchmark:
+    committers:
+      - michitux
+      - IdentityOverflow
+  ai-llm-matrix-bot:
+    committers:
+      - IdentityOverflow
+  antora:
+    committers:
+      - aubincleme
+  api-jsonstore:
+    emeritus:
+      - lucaa
+  api-random-page-names:
+    emeritus:
+      - ClemensRobbenhaar
+  api-rights:
+    committers:
+      - Josue-T
+      - mouhb
+    emeritus:
+      - surli
+      - lucaa
+  api-scriptcomponent:
+    emeritus:
+      - tmortagne
+  api-solrsecurity:
+    committers:
+      - tmortagne
+  api-uin-scriptservice:
+    emeritus:
+      - ClemensRobbenhaar
+  api-xdom-regex:
+    emeritus:
+      - slauriere
+  api-xff:
+    committers:
+      - tmortagne
+  appentrylistener:
+    emeritus:
+      - lucaa
+  application-activitypub:
+    committers:
+      - manuelleduc
+  application-admintools:
+    emeritus:
+      - michitux
+      - tmortagne
+      - ClemensRobbenhaar
+  application-antispam:
+    committers:
+      - vmassol
+      - tmortagne
+  application-back-to-top:
+    emeritus:
+      - slauriere
+  application-blog:
+    committers:
+      - vmassol
+      - manuelleduc
+      - acotiuga
+      - surli
+      - tmortagne
+      - petrenkonikita112263
+      - michitux
+      - mouhb
+    emeritus:
+      - ClemensRobbenhaar
+      - lucaa
+      - slauriere
+  application-changerequest:
+    committers:
+      - surli
+      - rstavro
+    emeritus:
+      - oanalavinia
+  application-chartjs:
+    emeritus:
+      - manuelleduc
+  application-deepl:
+    committers:
+      - slauriere
+    emeritus:
+      - aubincleme
+  application-diagram:
+    committers:
+      - acotiuga
+      - vmassol
+  application-discussions:
+    committers:
+      - surli
+  application-environment-switcher:
+    emeritus:
+      - mouhb
+  application-events:
+    emeritus:
+      - aubincleme
+  application-faq:
+    committers:
+      - vmassol
+  application-farm-tools:
+    committers:
+      - lucaa
+    emeritus:
+      - IdentityOverflow
+  application-favorites:
+    committers:
+      - Josue-T
+      - raphj
+      - acotiuga
+  application-feedback-form:
+    emeritus:
+      - raphj
+      - slauriere
+  application-filemanager:
+    committers:
+      - mflorea
+      - surli
+  application-flashmessages:
+    committers:
+      - KebabRonin
+    emeritus:
+      - tmortagne
+  application-forum:
+    committers:
+      - raphj
+      - acotiuga
+    emeritus:
+      - ClemensRobbenhaar
+  application-github-importer:
+    committers:
+      - vmassol
+  application-gitlab:
+    committers:
+      - sarahxb
+    emeritus:
+      - ldubost
+      - slauriere
+      - aubincleme
+      - lucaa
+  application-glossary:
+    committers:
+      - slauriere
+      - Josue-T
+    emeritus:
+      - ClemensRobbenhaar
+      - vmassol
+      - aubincleme
+  application-googleanalytics:
+    emeritus:
+      - vmassol
+  application-image-editor:
+    emeritus:
+      - trrenty
+  application-interactive-link-visualizer:
+    emeritus:
+      - ClemensRobbenhaar
+      - wthrajat
+  application-invoices:
+    committers:
+      - tmortagne
+  application-limits:
+    committers:
+      - raphj
+      - gdelhumeau
+  application-livedata-exporter:
+    committers:
+      - michitux
+  application-meeting:
+    committers:
+      - tmortagne
+  application-migrator:
+    emeritus:
+      - aubincleme
+  application-mocca-calendar:
+    committers:
+      - acotiuga
+    emeritus:
+      - ClemensRobbenhaar
+  application-nestedpagesmigrator:
+    committers:
+      - raphj
+    emeritus:
+      - mouhb
+  application-nextcloud:
+    committers:
+      - raphj
+  application-notification-word:
+    committers:
+      - surli
+  application-numbered-content:
+    committers:
+      - manuelleduc
+      - michitux
+    emeritus:
+      - slauriere
+  application-ocr:
+    emeritus:
+      - tmortagne
+  application-opengraph:
+    emeritus:
+      - manuelleduc
+  application-page-preview:
+    committers:
+      - Josue-T
+      - slauriere
+  application-paragraph-numbering:
+    emeritus:
+      - manuelleduc
+  application-pinnedchildpages:
+    emeritus:
+      - slauriere
+  application-piwik:
+    emeritus:
+      - ClemensRobbenhaar
+      - tmortagne
+  application-publication-workflow-review:
+    emeritus:
+      - mouhb
+  application-querygenerator:
+    committers:
+      - tmortagne
+  application-releasenotes:
+    committers:
+      - vmassol
+      - manuelleduc
+  application-replication:
+    committers:
+      - tmortagne
+      - mouhb
+    emeritus:
+      - rstavro
+      - surli
+  application-reviewpages:
+    committers:
+      - acotiuga
+    emeritus:
+      - ClemensRobbenhaar
+  application-scripting-documentation:
+    committers:
+      - raphj
+      - aubincleme
+  application-security-advisory:
+    committers:
+      - surli
+      - michitux
+  application-teams:
+    committers:
+      - tmortagne
+  application-templates:
+    committers:
+      - Sereza5
+  application-testreporting:
+    committers:
+      - Sereza5
+      - KebabRonin
+    emeritus:
+      - slauriere
+  application-transformation-wiki:
+    emeritus:
+      - slauriere
+  application-unified-documents:
+    committers:
+      - Josue-T
+      - slauriere
+      - fveron
+    emeritus:
+      - aubincleme
+  application-urlnormalizer:
+    committers:
+      - tmortagne
+      - vmassol
+      - aubincleme
+    emeritus:
+      - raphj
+  application-wiki-initializer:
+    committers:
+      - rstavro
+      - aubincleme
+  application-xcarousel:
+    committers:
+      - mathpce
+    emeritus:
+      - IdentityOverflow
+  application-xpoll:
+    emeritus:
+      - tmortagne
+  appwithinminutes-charts:
+    committers:
+      - ldubost
+  authenticator-customfield:
+    emeritus:
+      - tmortagne
+  authenticator-pam:
+    committers:
+      - tmortagne
+  authservice-backport:
+    emeritus:
+      - tmortagne
+  batchimport:
+    emeritus:
+      - mouhb
+      - lucaa
+  book-versions:
+    committers:
+      - Josue-T
+      - mathpce
+      - rstavro
+      - IdentityOverflow
+      - aubincleme
+      - ldubost
+      - lucaa
+  chainpad-netflux-webjar:
+    committers:
+      - mflorea
+  chainpad-webjar:
+    committers:
+      - mflorea
+  cli:
+    committers:
+      - raphj
+      - Josue-T
+      - mathpce
+  concurrent:
+    committers:
+      - tmortagne
+  confluence:
+    committers:
+      - raphj
+      - Farcasut
+      - Josue-T
+      - rbancescu
+      - tmortagne
+      - rstavro
+      - trrenty
+      - aubincleme
+      - IdentityOverflow
+      - michitux
+    emeritus:
+      - ClemensRobbenhaar
+      - mouhb
+      - oanalavinia
+  cql:
+    committers:
+      - raphj
+  cristal:
+    committers:
+      - mflorea
+      - manuelleduc
+      - pjeanjean
+      - tkrieck
+      - ldubost
+  cristal-integration:
+    committers:
+      - manuelleduc
+      - pjeanjean
+  cristal-integration-nextcloud:
+    committers:
+      - manuelleduc
+      - pjeanjean
+  documentation:
+    committers:
+      - vmassol
+      - raphj
+      - lucaa
+      - Josue-T
+      - surli
+      - Sereza5
+  dokuwiki:
+    committers:
+      - michitux
+  draw.io:
+    emeritus:
+      - oanalavinia
+  embed:
+    committers:
+      - Josue-T
+  export-tools:
+    committers:
+      - Josue-T
+  extension-tweak:
+    committers:
+      - surli
+      - tmortagne
+  figure:
+    committers:
+      - vmassol
+    emeritus:
+      - manuelleduc
+  guided-tour:
+    committers:
+      - ChiuchiuSorin
+      - sarahxb
+      - manuelleduc
+  info.bliki.wikipedia_parser:
+    emeritus:
+      - tmortagne
+  jira:
+    committers:
+      - Josue-T
+      - vmassol
+      - trrenty
+      - surli
+    emeritus:
+      - oanalavinia
+  latex:
+    committers:
+      - vmassol
+    emeritus:
+      - manuelleduc
+      - michitux
+  layout:
+    committers:
+      - Josue-T
+  ldap:
+    committers:
+      - tmortagne
+      - Josue-T
+      - trrenty
+      - raphj
+      - michitux
+    emeritus:
+      - ClemensRobbenhaar
+      - oanalavinia
+      - aubincleme
+  link-format:
+    committers:
+      - Josue-T
+  listener-formula-pre-cacher:
+    committers:
+      - lucaa
+    emeritus:
+      - aubincleme
+  livedata-inline-table:
+    committers:
+      - Josue-T
+    emeritus:
+      - douakli
+  location-search-macro:
+    committers:
+      - raphj
+    emeritus:
+      - rstavro
+  machine-translation:
+    committers:
+      - slauriere
+      - Josue-T
+  macro-attachments:
+    committers:
+      - acotiuga
+  macro-code-cached:
+    committers:
+      - vmassol
+  macro-docaccordion:
+    committers:
+      - acotiuga
+  macro-formula:
+    committers:
+      - vmassol
+  macro-fullcalendar:
+    committers:
+      - ChiuchiuSorin
+      - KebabRonin
+      - trrenty
+    emeritus:
+      - mflorea
+  macro-homepage-block:
+    emeritus:
+      - ldubost
+  macro-imagemap:
+    emeritus:
+      - lucaa
+  macro-job:
+    committers:
+      - tmortagne
+      - lucaa
+  macro-jwplayer:
+    emeritus:
+      - acotiuga
+  macro-kanban:
+    committers:
+      - trrenty
+      - KebabRonin
+      - slauriere
+      - petrenkonikita112263
+      - Farcasut
+  macro-kroki:
+    emeritus:
+      - ApostuDaniel
+  macro-livetable-excel-export:
+    emeritus:
+      - lucaa
+  macro-mathjax:
+    committers:
+      - vmassol
+      - mflorea
+    emeritus:
+      - oanalavinia
+      - manuelleduc
+  macro-pdfviewer:
+    emeritus:
+      - tmortagne
+  macro-plantuml:
+    committers:
+      - vmassol
+      - aubincleme
+  macro-showhide:
+    committers:
+      - KebabRonin
+      - ChiuchiuSorin
+    emeritus:
+      - ClemensRobbenhaar
+      - acotiuga
+  macro-sortabletables:
+    emeritus:
+      - ClemensRobbenhaar
+  macro-taggedpages:
+    emeritus:
+      - clemdee
+  managed-dependencies-maven-plugin:
+    emeritus:
+      - aubincleme
+  mediawiki:
+    committers:
+      - raphj
+      - tmortagne
+  mfa:
+    committers:
+      - tmortagne
+  netflux-websocket-webjar:
+    committers:
+      - mflorea
+  oidc:
+    committers:
+      - tmortagne
+      - fveron
+      - trrenty
+      - manuelleduc
+      - raphj
+      - ChiuchiuSorin
+      - Josue-T
+      - lucaa
+      - aubincleme
+    emeritus:
+      - ClemensRobbenhaar
+  openproject:
+    committers:
+      - ldubost
+  packaging-snap:
+    emeritus:
+      - VedantPol
+  page-rights-viewer:
+    committers:
+      - mouhb
+      - aubincleme
+  personal-pages:
+    committers:
+      - kiloniner
+  prismjs:
+    committers:
+      - vmassol
+  python:
+    committers:
+      - tmortagne
+  redirect:
+    committers:
+      - Josue-T
+      - IdentityOverflow
+  repository-npm:
+    committers:
+      - tmortagne
+  rss-display:
+    committers:
+      - vmassol
+  searchgrid:
+    committers:
+      - slauriere
+  svg-rasterizer:
+    emeritus:
+      - vmassol
+  swagger:
+    committers:
+      - Farcasut
+  syntax-markdown:
+    committers:
+      - vmassol
+      - pjeanjean
+  synthetic-data-generator:
+    committers:
+      - tmortagne
+  system-properties-updater:
+    committers:
+      - mouhb
+      - gsautner
+    emeritus:
+      - aubincleme
+  thymeleaf:
+    emeritus:
+      - manuelleduc
+  url-mapping:
+    committers:
+      - raphj
+  user-common:
+    committers:
+      - raphj
+  userauthenticatedevent-backport:
+    committers:
+      - tmortagne
+  very-simple-status:
+    committers:
+      - tkrieck
+  webjar-blueimp-gallery:
+    emeritus:
+      - oanalavinia
+  wiki-editor-devtools:
+    committers:
+      - Sereza5
+      - surli
+      - acotiuga
+    emeritus:
+      - vmassol
+  workflow-publication:
+    committers:
+      - acotiuga
+      - fveron
+      - mathpce
+    emeritus:
+      - ClemensRobbenhaar
+      - lucaa
+      - slauriere
+      - aubincleme
+  xinit:
+    emeritus:
+      - kevinwaro
+  xtool:
+    emeritus:
+      - raphj
+  xwiki-authenticator-trusted:
+    committers:
+      - Josue-T
+      - rstavro
+      - raphj
+      - aubincleme
+      - tmortagne
+    emeritus:
+      - ldubost
+  xwiki-helm:
+    committers:
+      - gsautner
+    emeritus:
+      - mmoreiradj
+      - GridexX
+  xwiki-restserver:
+    committers:
+      - gdelhumeau
+# Former members of the organization who worked on none of the repositories above in the past 5 years.
+emeritus:
+  - 9inpachi
+  - abocquet
+  - abusenius
+  - AndreasJonsson
+  - AndreeaMoisa
+  - andreluc
+  - arunreddy
+  - bflueras
+  - bouquetf
+  - chalx
+  - chamika
+  - cjdelisle
+  - Clementmagnard
+  - cristofp
+  - DamianArado
+  - denisgotthans
+  - dgervalle
+  - DjeblounSidali
+  - dschuan
+  - ElBatou
+  - EmilySterenfeld
+  - evalica
+  - fitzlf
+  - flaviusx
+  - Flixt
+  - fmancinelli
+  - guillaumefenollar
+  - Haxsen
+  - InsanusMokrassar
+  - jaindiv26
+  - jamesxu326
+  - jbousque
+  - jhaimerl
+  - jmarks
+  - kanedafromparis
+  - KebirYacine
+  - kriptonis
+  - maximaker
+  - melix
+  - mstaicu
+  - nehagup
+  - oster
+  - pa1pal
+  - pabro
+  - Pbast
+  - pbondoer
+  - pcojan
+  - plandes
+  - polx
+  - rebelthor
+  - Remorax
+  - sachin10101998
+  - sanchita141011
+  - sarthakgupta072
+  - sauthieg
+  - savis
+  - sbaloul
+  - sdumitriu
+  - ShermanTank
+  - slayerjain
+  - sorinello
+  - tdelafosse
+  - woshilapin
+  - yflory
+  - zoubir
