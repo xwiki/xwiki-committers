@@ -53,6 +53,9 @@ repositories:
   api-xff:
     committers:
       - tmortagne
+  app-launcher:
+    committers:
+      - christophe-nc
   appentrylistener:
     emeritus:
       - lucaa
