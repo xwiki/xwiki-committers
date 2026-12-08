@@ -51,7 +51,9 @@ const write = (args) => {
 const getAll = (path) => JSON.parse(gh(['--paginate', '--slurp', path])).flat();
 const lc = (a) => (a || []).map((l) => String(l).toLowerCase());
 
-const repos = getAll(`orgs/${ORG}/repos?per_page=100`).filter((r) => !r.archived).map((r) => r.name);
+// Private repositories are the temporary forks of GitHub security advisories (`<repo>-ghsa-…`): their access comes
+// from the advisory, and GitHub refuses to give a team access to them (HTTP 422).
+const repos = getAll(`orgs/${ORG}/repos?per_page=100`).filter((r) => !r.archived && !r.private).map((r) => r.name);
 const teams = new Map(getAll(`orgs/${ORG}/teams?per_page=100`).map((t) => [t.slug, t]));
 
 const desired = [{ slug: 'core-committers', members: lc(lists.xwiki.committers), repos }];
