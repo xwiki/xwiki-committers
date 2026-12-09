@@ -2,6 +2,8 @@
 # Rules: https://forum.xwiki.org/t/19109/18 (and https://dev.xwiki.org/xwiki/bin/view/Community/Committership).
 # - committers: GitHub logins; the repository's team gets Admin on it.
 # - emeritus: former committers of the repository; coming back only requires asking.
+# - jira: the key of the repository's JIRA project, for the JIRA group sync, when its pom.xml doesn't name it
+#   (a new project, before its first push) or names another project's.
 # Core committers (xwiki.yaml) have access to every repository; they're listed here only where they work.
 # A repository missing from this file has no committers.
 # Every change is a pull request linking the vote (or the emeritus notice).

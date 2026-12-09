@@ -22,7 +22,8 @@
 // - a repository ruleset preventing force-pushes and deletion of master, stable-* and the default branch. The
 //   free plan has no organization rulesets, so each repository gets its own, and repository admins (the
 //   committer teams) could remove it: this script puts it back;
-// - only organization owners can delete or transfer a repository (organization setting).
+// - only organization owners can delete or transfer a repository: an organization setting the REST API can't change,
+//   reported until it is set by hand.
 // Dry run by default: prints the changes. `--apply` makes them (needs an org owner token in GH_TOKEN).
 // The repositories' other rulesets are left alone.
 import { gh, getAll, write } from './gh.mjs';
@@ -49,8 +50,10 @@ const same = (r) => r.enforcement === RULESET.enforcement && r.target === RULESE
 
 const plan = [];
 const org = JSON.parse(gh([`orgs/${ORG}`]));
-if (org.members_can_delete_repositories) plan.push({ what: 'restrict repository deletion and transfer to org owners',
-  args: ['-X', 'PATCH', `orgs/${ORG}`, '-F', 'members_can_delete_repositories=false'] });
+// The REST API ignores this setting (a PATCH answers 200 and changes nothing): it is only reported.
+const byHand = org.members_can_delete_repositories ? 'only organization owners can delete or transfer a repository: '
+  + `uncheck "Repository deletion and transfer" in https://github.com/organizations/${ORG}/settings/member_privileges`
+  : null;
 
 const repos = getAll(`orgs/${ORG}/repos?per_page=100`).filter((r) => !r.archived);
 const skipped = repos.filter((r) => r.private).map((r) => r.name);
@@ -69,6 +72,7 @@ for (const step of plan) {
   console.log(`${APPLY ? '' : '[dry run] '}${step.what}`);
   if (APPLY) write(step.args, step.input);
 }
+if (byHand) console.warn(`! to do by hand: ${byHand}`);
 if (skipped.length) {
   console.warn(`! private repositories skipped (no rulesets on the free plan): ${skipped.join(', ')}`);
 }
