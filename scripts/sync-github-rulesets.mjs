@@ -25,7 +25,7 @@
 // - only organization owners can delete or transfer a repository (organization setting).
 // Dry run by default: prints the changes. `--apply` makes them (needs an org owner token in GH_TOKEN).
 // The repositories' other rulesets are left alone.
-import { execFileSync } from 'node:child_process';
+import { gh, getAll, write } from './gh.mjs';
 
 const ORG = 'xwiki-contrib';
 const APPLY = process.argv.includes('--apply');
@@ -39,17 +39,6 @@ const RULESET = {
   bypass_actors: []
 };
 
-// GitHub answers the odd request with a 502 over a few hundred calls: retry those.
-function gh(args, input, tries = 3) {
-  try {
-    return execFileSync('gh', ['api', ...args],
-      { encoding: 'utf8', input, maxBuffer: 1 << 28, stdio: ['pipe', 'pipe', 'pipe'] });
-  } catch (e) {
-    if (tries > 1 && /HTTP 50[234]/.test(e.stderr)) return gh(args, input, tries - 1);
-    throw e;
-  }
-}
-const getAll = (path) => JSON.parse(gh(['--paginate', '--slurp', path])).flat();
 const sorted = (a) => [...a].sort();
 const sameSet = (a, b) => JSON.stringify(sorted(a)) === JSON.stringify(sorted(b));
 const same = (r) => r.enforcement === RULESET.enforcement && r.target === RULESET.target
@@ -78,7 +67,7 @@ for (const repo of repos.filter((r) => !r.private).map((r) => r.name)) {
 
 for (const step of plan) {
   console.log(`${APPLY ? '' : '[dry run] '}${step.what}`);
-  if (APPLY) gh(step.args, step.input);
+  if (APPLY) write(step.args, step.input);
 }
 if (skipped.length) {
   console.warn(`! private repositories skipped (no rulesets on the free plan): ${skipped.join(', ')}`);

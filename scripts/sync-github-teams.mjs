@@ -23,7 +23,7 @@
 // - team `<repo>-committers` for each repository with committers, Admin on that repository (point 15).
 // Dry run by default: prints the changes. `--apply` makes them (needs an org owner token in GH_TOKEN).
 // Teams it doesn't manage (xwikiorg, security...) are left alone.
-import { execFileSync } from 'node:child_process';
+import { gh, getAll, write } from './gh.mjs';
 import { load, validate } from './lists.mjs';
 
 const ORG = 'xwiki-contrib';
@@ -32,23 +32,6 @@ const lists = load();
 const errors = validate(lists);
 if (errors.length) { errors.forEach((e) => console.error(e)); process.exit(1); }
 
-const gh = (args, input) => execFileSync('gh', ['api', ...args], { encoding: 'utf8', input, maxBuffer: 1 << 28 });
-// GitHub's secondary rate limit refuses bursts of writes (about 80 a minute, 500 an hour) with a 429 or a 403:
-// writes are spaced by a second, as GitHub asks, and a refused one is retried after a growing wait.
-const sleep = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
-const write = (args) => {
-  for (let wait = 60;; wait = Math.min(wait * 2, 900)) {
-    sleep(1000);
-    try {
-      return gh(args);
-    } catch (e) {
-      if (!/HTTP (429|403)/.test(e.stderr) || !/rate limit|HTTP 429/i.test(`${e.stderr}${e.stdout}`)) throw e;
-      console.log(`  rate limited, retrying in ${wait}s`);
-      sleep(wait * 1000);
-    }
-  }
-};
-const getAll = (path) => JSON.parse(gh(['--paginate', '--slurp', path])).flat();
 const lc = (a) => (a || []).map((l) => String(l).toLowerCase());
 
 // Private repositories are the temporary forks of GitHub security advisories (`<repo>-ghsa-…`): their access comes

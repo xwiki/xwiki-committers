@@ -61,6 +61,8 @@ function projectKey(repo) {
       '-H', 'Accept: application/vnd.github.raw'], { encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] });
   } catch { return null; }
   // The contrib parent builds <issueManagement> from this property; some poms spell the URL out instead.
+  // A key in an XML comment is not the project's (very-simple-status keeps a commented-out RPN, another project's).
+  pom = pom.replace(/<!--[\s\S]*?-->/g, '');
   const id = pom.match(/<xwiki\.issueManagement\.jira\.id>\s*([A-Z][A-Z0-9_]*)\s*</)?.[1];
   const im = pom.match(/<issueManagement>[\s\S]*?<\/issueManagement>/)?.[0] || '';
   return id || im.match(/jira\.xwiki\.org\/(?:browse|projects)\/([A-Z][A-Z0-9_]*)/)?.[1] || null;
@@ -87,8 +89,11 @@ const plan = [], warnings = [];
 const projects = new Map();
 for (const [repo, l] of Object.entries(lists.contrib.repositories || {})) {
   if (!l.committers?.length) continue;
-  const key = projectKey(repo) || keyFromCommits(repo);
+  const fromPom = projectKey(repo);
+  const key = fromPom || keyFromCommits(repo);
   if (!key) { warnings.push(`${repo}: no JIRA project key in its pom.xml or its commits`); continue; }
+  // The project gets the repository's committers as administrators: show where its key comes from, for review.
+  console.log(`${repo} -> ${key} (from its ${fromPom ? 'pom.xml' : 'commits'})`);
   if (!projects.has(key)) projects.set(key, new Set());
   for (const c of l.committers) {
     const u = people.get(String(c).toLowerCase())?.jira;
