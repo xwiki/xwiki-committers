@@ -62,6 +62,9 @@ export function validate({ xwiki, contrib, people }) {
   check('xwiki-contrib.yaml emeritus', contrib.emeritus);
   for (const [repo, lists] of Object.entries(contrib.repositories || {})) {
     const rc = check(`xwiki-contrib.yaml ${repo} committers`, lists.committers);
+    if (lists.jira !== undefined && !/^[A-Z][A-Z0-9_]{1,9}$/.test(String(lists.jira))) {
+      errors.push(`xwiki-contrib.yaml ${repo}: jira must be a JIRA project key (at most 10 characters)`);
+    }
     for (const l of check(`xwiki-contrib.yaml ${repo} emeritus`, lists.emeritus)) {
       if (rc.has(l)) errors.push(`xwiki-contrib.yaml ${repo}: ${l} is both committer and emeritus`);
     }

@@ -24,8 +24,8 @@
 //   from people.yaml;
 // - that group in the project's "Committers" role (resolve issues, set the Confidential security level) and
 //   "Administrators" role (project administration, which replaces the Project Lead).
-// The project of a repository is the JIRA key of its root pom.xml (xwiki.issueManagement.jira.id, or the
-// <issueManagement> URL), else the key its recent commits reference most.
+// The project of a repository is its `jira` key in xwiki-contrib.yaml, else the JIRA key of its root pom.xml
+// (xwiki.issueManagement.jira.id, or the <issueManagement> URL), else the key its recent commits reference most.
 // Dry run by default: prints the changes. `--apply` makes them (needs a JIRA administrator token in
 // JIRA_API_TOKEN). The roles' other members (xwiki-committers, contrib-committers...) are left alone.
 import { execFileSync } from 'node:child_process';
@@ -89,11 +89,14 @@ const plan = [], warnings = [];
 const projects = new Map();
 for (const [repo, l] of Object.entries(lists.contrib.repositories || {})) {
   if (!l.committers?.length) continue;
-  const fromPom = projectKey(repo);
-  const key = fromPom || keyFromCommits(repo);
-  if (!key) { warnings.push(`${repo}: no JIRA project key in its pom.xml or its commits`); continue; }
+  const fromPom = l.jira ? null : projectKey(repo);
+  const key = l.jira || fromPom || keyFromCommits(repo);
+  if (!key) {
+    warnings.push(`${repo}: no JIRA project key in xwiki-contrib.yaml, its pom.xml or its commits`);
+    continue;
+  }
   // The project gets the repository's committers as administrators: show where its key comes from, for review.
-  console.log(`${repo} -> ${key} (from its ${fromPom ? 'pom.xml' : 'commits'})`);
+  console.log(`${repo} -> ${key} (from ${l.jira ? 'xwiki-contrib.yaml' : fromPom ? 'its pom.xml' : 'its commits'})`);
   if (!projects.has(key)) projects.set(key, new Set());
   for (const c of l.committers) {
     const u = people.get(String(c).toLowerCase())?.jira;
