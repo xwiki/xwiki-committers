@@ -62,7 +62,7 @@ people:
   jvelo: { github_id: 58958 }
   kaaloo: { github_id: 67010 }
   kanedafromparis: { github_id: 1420213 }
-  KebabRonin: { github_id: 92524740 }
+  KebabRonin: { github_id: 92524740, jira: abrassat }
   KebirYacine: { github_id: 2064139 }
   kevinwaro: { github_id: 10372162 }
   kiloniner: { github_id: 17270947, jira: KiloNiner }
