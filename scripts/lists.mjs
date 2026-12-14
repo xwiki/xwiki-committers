@@ -54,6 +54,11 @@ export function validate({ xwiki, contrib, people }) {
   };
   for (const [login, info] of Object.entries(people)) {
     if (!Number.isInteger(info?.github_id)) errors.push(`people.yaml: ${login} needs its numeric github_id`);
+    for (const [other, id] of Object.entries(info?.other_accounts || {})) {
+      if (!Number.isInteger(id)) errors.push(`people.yaml: ${login}'s other account ${other} needs its numeric github_id`);
+      // An account belongs to one person: listed once, either as a person or as another account of one.
+      if (known.has(other.toLowerCase())) errors.push(`people.yaml: ${other} is both a person and an account of ${login}`);
+    }
   }
   const c = check('xwiki.yaml committers', xwiki.committers);
   for (const l of check('xwiki.yaml emeritus', xwiki.emeritus)) {
