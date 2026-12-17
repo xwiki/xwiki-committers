@@ -420,6 +420,7 @@ repositories:
   guided-tour:
     committers:
       - ChiuchiuSorin
+      - KebabRonin
       - sarahxb
       - manuelleduc
   info.bliki.wikipedia_parser:

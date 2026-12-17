@@ -1,5 +1,7 @@
 # Everyone listed in xwiki.yaml or xwiki-contrib.yaml, keyed by GitHub login, with their username on each of our
 # servers once a sync needs it: xwikiorg (xwiki.org), jira, forum, openproject, nexus. No email addresses here.
+# other_accounts: the person's other GitHub accounts (login: numeric id). Their commits are the person's when
+# deciding who works on a repository; only the account listed here gets access.
 people:
   9inpachi: { github_id: 36920441 }
   abocquet: { github_id: 4300678 }
@@ -63,7 +65,7 @@ people:
   jvelo: { github_id: 58958 }
   kaaloo: { github_id: 67010 }
   kanedafromparis: { github_id: 1420213 }
-  KebabRonin: { github_id: 92524740, jira: abrassat }
+  KebabRonin: { github_id: 92524740, jira: abrassat, other_accounts: { abrassat: 244685447 } }
   KebirYacine: { github_id: 2064139 }
   kevinwaro: { github_id: 10372162 }
   kiloniner: { github_id: 17270947, jira: KiloNiner }
