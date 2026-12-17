@@ -393,6 +393,8 @@ repositories:
     committers:
       - michitux
   draw.io:
+    committers:
+      - Farcasut
     emeritus:
       - oanalavinia
   embed:
