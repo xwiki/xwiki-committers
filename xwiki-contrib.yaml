@@ -95,6 +95,7 @@ repositories:
     committers:
       - surli
       - rstavro
+      - Josue-T
     emeritus:
       - oanalavinia
   application-chartjs:
@@ -186,6 +187,7 @@ repositories:
     committers:
       - raphj
       - gdelhumeau
+      - ChiuchiuSorin
   application-livedata-exporter:
     committers:
       - michitux
@@ -259,6 +261,9 @@ repositories:
       - acotiuga
     emeritus:
       - ClemensRobbenhaar
+  application-rfc:
+    committers:
+      - ciaens
   application-scripting-documentation:
     committers:
       - raphj
@@ -549,6 +554,7 @@ repositories:
     committers:
       - raphj
       - tmortagne
+      - rstavro
   mfa:
     committers:
       - tmortagne
