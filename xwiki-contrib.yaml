@@ -590,6 +590,9 @@ repositories:
     committers:
       - mouhb
       - aubincleme
+  parent:
+    committers:
+      - mouhb
   personal-pages:
     committers:
       - kiloniner
