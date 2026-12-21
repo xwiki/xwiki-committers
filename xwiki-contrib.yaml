@@ -561,6 +561,10 @@ repositories:
       - raphj
       - tmortagne
       - rstavro
+  mermaid:
+    jira: MERMAID
+    committers:
+      - vmassol
   mfa:
     committers:
       - tmortagne
