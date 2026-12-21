@@ -22,7 +22,8 @@
 // - team `core-committers`: the core committers of xwiki.yaml, Admin on every repository (proposal point 5);
 // - team `<repo>-committers` for each repository with committers, Admin on that repository (point 15).
 // Dry run by default: prints the changes. `--apply` makes them (needs an org owner token in GH_TOKEN).
-// Teams it doesn't manage (xwikiorg, security...) are left alone.
+// Teams it doesn't manage (security...) are left alone, and so are the repositories it doesn't manage (private
+// security advisory forks, archived repositories): a team's access to them is never removed.
 import { gh, getAll, write } from './gh.mjs';
 import { load, validate } from './lists.mjs';
 
@@ -38,6 +39,13 @@ const lc = (a) => (a || []).map((l) => String(l).toLowerCase());
 // from the advisory, and GitHub refuses to give a team access to them (HTTP 422).
 const repos = getAll(`orgs/${ORG}/repos?per_page=100`).filter((r) => !r.archived && !r.private).map((r) => r.name);
 const teams = new Map(getAll(`orgs/${ORG}/teams?per_page=100`).map((t) => [t.slug, t]));
+// The security team sees the draft security advisories of every repository. It isn't managed here, but a missing
+// one means it was deleted by mistake (e.g. with a parent team, which deletes its child teams): refuse to sync
+// until it's recreated, rather than carry on unnoticed.
+if (!teams.has('security')) {
+  console.error(`! The security team of ${ORG} is missing: recreate it, and add it back to the draft advisories.`);
+  process.exit(1);
+}
 
 const desired = [{ slug: 'core-committers', members: lc(lists.xwiki.committers), repos }];
 for (const [repo, l] of Object.entries(lists.contrib.repositories || {})) {
@@ -64,7 +72,7 @@ for (const t of desired) {
     .map((r) => [r.name, r.role_name])) : new Map();
   for (const r of t.repos.filter((r) => current.get(r) !== 'admin')) plan.push({ what: `give ${t.slug} admin on ${r}`,
     args: ['-X', 'PUT', `orgs/${ORG}/teams/${t.slug}/repos/${ORG}/${r}`, '-f', 'permission=admin'] });
-  for (const r of [...current.keys()].filter((r) => !t.repos.includes(r))) plan.push({
+  for (const r of [...current.keys()].filter((r) => repos.includes(r) && !t.repos.includes(r))) plan.push({
     what: `remove ${t.slug} from ${r}`, args: ['-X', 'DELETE', `orgs/${ORG}/teams/${t.slug}/repos/${ORG}/${r}`] });
 }
 // Teams `*-committers` of repositories that no longer have committers.
