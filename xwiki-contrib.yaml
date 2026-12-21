@@ -593,6 +593,11 @@ repositories:
   parent:
     committers:
       - mouhb
+      - Josue-T
+      - fveron
+      - raphj
+      - pjeanjean
+      - rstavro
   personal-pages:
     committers:
       - kiloniner
